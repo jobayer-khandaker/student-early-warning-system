@@ -22,7 +22,7 @@ st.set_page_config(
 )
 
 # Root project directory
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent
 
 
 # ==========================================
